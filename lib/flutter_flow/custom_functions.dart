@@ -1,0 +1,10 @@
+export '/custom_code/functions/tem_maiuscula.dart';
+export '/custom_code/functions/tem_numero.dart';
+export '/custom_code/functions/tem_especial.dart';
+export '/custom_code/functions/senha_forte_valida.dart';
+export '/custom_code/functions/eh_bebida.dart';
+export '/custom_code/functions/filtrar_produtos.dart';
+export '/custom_code/functions/formatar_cep.dart';
+export '/custom_code/functions/garantir_endereco_inicial.dart';
+export '/custom_code/functions/adicionar_endereco_na_lista.dart';
+export '/custom_code/functions/eh_endereco_padrao.dart';

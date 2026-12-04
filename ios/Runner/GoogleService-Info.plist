@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>820358432771-oa3piejsa85ivsuuknn2l6hb60ogq6oi.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.820358432771-oa3piejsa85ivsuuknn2l6hb60ogq6oi</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBd4eGIzv4gj3vukh4gWPDsat77j8vKbnw</string>
+	<key>GCM_SENDER_ID</key>
+	<string>820358432771</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.gabriel.saborlocal</string>
+	<key>PROJECT_ID</key>
+	<string>sabor-mineiro-5ff4a</string>
+	<key>STORAGE_BUCKET</key>
+	<string>sabor-mineiro-5ff4a.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:820358432771:ios:37fa2f3216af175e5ce636</string>
+</dict>
+</plist>
