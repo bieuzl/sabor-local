@@ -238,4 +238,6 @@ Projeto desenvolvido no curso de **Análise e Desenvolvimento de Sistemas — Fa
 - **Gabriel de França Castro** — Desenvolvimento Mobile, Integrações de APIs & Arquitetura ([Portfólio](https://my-portfolio-seven-beryl-94.vercel.app/))
 - **Yuri** — Colaboração e desenvolvimento (**Grupo FN**)
 - **Vinicius** — Colaboração e desenvolvimento (**Grupo FN**)
-- **Alexandre, Jhow e Peu** — Colaboração e desenvolvimento (**Grupo FN**)
+- **Alexandre** — Colaboração e desenvolvimento (**Grupo FN**)
+- **Jhow** — Colaboração e desenvolvimento (**Grupo FN**)
+- **Peu** — Colaboração e desenvolvimento (**Grupo FN**)
