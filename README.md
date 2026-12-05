@@ -236,4 +236,6 @@ flutter run
 Projeto desenvolvido no curso de **Análise e Desenvolvimento de Sistemas — Faculdade Impacta** (**Grupo FN**).
 
 - **Gabriel de França Castro** — Desenvolvimento Mobile, Integrações de APIs & Arquitetura ([Portfólio](https://my-portfolio-seven-beryl-94.vercel.app/))
-- **Alexandre, Jhow, Peu, Yuri e Vinicius** — Colaboração e desenvolvimento (**Grupo FN**)
+- **Yuri** — Colaboração e desenvolvimento (**Grupo FN**)
+- **Vinicius** — Colaboração e desenvolvimento (**Grupo FN**)
+- **Alexandre, Jhow e Peu** — Colaboração e desenvolvimento (**Grupo FN**)
